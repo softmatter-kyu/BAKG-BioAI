@@ -367,14 +367,14 @@ window.BAKG_BIOAI_DATA = {
           name: { ko: "류성옥 박사 (Seongok Ryu)", en: "Dr. Seongok Ryu" },
           affiliation: "AI Biotech Startup",
           initials: "SR",
-          linkedin: "https://www.linkedin.com/in/seongok-ryu-502b91249",
+          linkedin: "https://www.linkedin.com/in/seongok-ryu-rheu-502b91249",
           talk: "Data-driven Discovery using AI (Small Molecule Drug Discovery)"
         },
         {
           name: { ko: "조영주 교수 (YoungJu Jo)", en: "Prof. YoungJu Jo" },
           affiliation: "UC Berkeley",
           initials: "YJ",
-          linkedin: "",
+          linkedin: "https://www.linkedin.com/in/youngju-jo",
           website: "https://youngju-jo.github.io/",
           talk: "Control of Neural Computations & Optogenetics"
         }
@@ -407,6 +407,7 @@ window.BAKG_BIOAI_DATA = {
           name: { ko: "선광규 박사 (Gwanggyu Sun)", en: "Dr. Gwanggyu Sun" },
           affiliation: "Arc Institute",
           initials: "GS",
+          linkedin: "https://www.linkedin.com/in/ggsun",
           website: "https://www.biorxiv.org/content/10.64898/2026.10.21.760802v1",
           talk: "Genome Modeling & Noncoding Mining with Evo 2 (DNA Foundation Model)"
         },
@@ -414,6 +415,7 @@ window.BAKG_BIOAI_DATA = {
           name: { ko: "이진섭 박사 (Jinseop Lee)", en: "Dr. Jinseop Lee" },
           affiliation: "Chan Zuckerberg Biohub",
           initials: "JL",
+          linkedin: "https://www.linkedin.com/in/mjslee0921",
           talk: "Protein Structure Prediction & Therapeutic Design with ESM"
         }
       ],
@@ -474,6 +476,7 @@ window.BAKG_BIOAI_DATA = {
           name: { ko: "최규환 박사 (Kyu Hwan Choi)", en: "Dr. Kyu Hwan Choi" },
           affiliation: "Stanford University · BAKG BioAI",
           initials: "KC",
+          linkedin: "https://www.linkedin.com/in/kyuhwan-choi",
           talk: "Mechanical Characterization of Biomaterials"
         }
       ],
@@ -496,6 +499,7 @@ window.BAKG_BIOAI_DATA = {
           name: { ko: "홍선혜 박사 (Sun Hae Hong)", en: "Dr. Sun Hae Hong" },
           affiliation: "Tempus AI",
           initials: "SH",
+          linkedin: "https://www.linkedin.com/in/sunhong",
           talk: "Histogenomics + Foundation Models at Tempus"
         }
       ],
@@ -574,7 +578,7 @@ window.BAKG_BIOAI_DATA = {
         en: "Noncoding Genome Mining with Evo Biological Language Models"
       },
       participants: [
-        { name: { ko: "선광규 (Arc Institute)", en: "Gwanggyu Sun (Arc Institute)" }, linkedin: "" }
+        { name: { ko: "선광규 (Arc Institute)", en: "Gwanggyu Sun (Arc Institute)" }, linkedin: "https://www.linkedin.com/in/ggsun" }
       ],
       links: [
         { label: "bioRxiv Preprint ↗", href: "https://www.biorxiv.org/content/10.64898/2026.10.21.760802v1" }
@@ -625,7 +629,7 @@ window.BAKG_BIOAI_DATA = {
       },
       participants: [
         { name: { ko: "황민하 (Microsoft AI)", en: "Minha Hwang (Microsoft AI)" }, linkedin: "https://www.linkedin.com/in/minha-hwang-7440771" },
-        { name: { ko: "류성옥", en: "Seongok Ryu" }, linkedin: "https://www.linkedin.com/in/seongok-ryu-502b91249" }
+        { name: { ko: "류성옥", en: "Seongok Ryu" }, linkedin: "https://www.linkedin.com/in/seongok-ryu-rheu-502b91249" }
       ],
       links: [
         { label: "Microsoft GraphRAG ↗", href: "https://github.com/microsoft/graphrag" }
@@ -662,7 +666,7 @@ window.BAKG_BIOAI_DATA = {
       },
       proposer: {
         name: { ko: "황민하 · 류성옥 (BioAI 멤버)", en: "Minha Hwang · Seongok Ryu" },
-        linkedin: "https://www.linkedin.com/in/seongok-ryu-502b91249"
+        linkedin: "https://www.linkedin.com/in/seongok-ryu-rheu-502b91249"
       },
       positions: [
         { label: "GraphRAG / LLM Engineer", type: "ai" },
@@ -765,7 +769,8 @@ window.BAKG_BIOAI_DATA = {
       affiliation: "Stanford University · BioAI Board",
       initials: "최",
       contacts: [
-        { label: "softmatter.kyu@gmail.com", href: "mailto:softmatter.kyu@gmail.com" }
+        { label: "softmatter.kyu@gmail.com", href: "mailto:softmatter.kyu@gmail.com" },
+        { label: "LinkedIn", href: "https://www.linkedin.com/in/kyuhwan-choi" }
       ],
       keywords: [
         { label: "Biomaterials · Soft Matter", type: "bio" },
