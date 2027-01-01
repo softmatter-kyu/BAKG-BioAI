@@ -742,11 +742,12 @@ window.BAKG_BIOAI_DATA = {
       ]
     },
     {
-      name: { ko: "이보형 (Bohyeong Lee)", en: "Bohyeong Lee" },
+      name: { ko: "이보형 (Bohyoung Lee)", en: "Bohyoung Lee" },
       affiliation: "JD / PhD · BioAI Board",
       initials: "이",
       contacts: [
-        { label: "bhyolee7991@gmail.com", href: "mailto:bhyolee7991@gmail.com" }
+        { label: "bhyolee7991@gmail.com", href: "mailto:bhyolee7991@gmail.com" },
+        { label: "LinkedIn", href: "https://www.linkedin.com/in/bohyounglee/" }
       ],
       keywords: [
         { label: "Bio Patent Law", type: "bio" },
