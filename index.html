@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAKG BioAI · Bay Area K-Group 직속 BioAI 소모임</title>
+  <meta name="description" content="Bay Area K-Group 직속 BioAI 소모임 — 실리콘밸리 바이오·AI 연구자, 엔지니어, 업계 전문가들의 세미나 및 협업 허브" />
+
+  <!-- Open Graph / Social Preview (KakaoTalk & LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BAKG BioAI · Bay Area K-Group" />
+  <meta property="og:description" content="실리콘밸리 Bio × AI 연구자·엔지니어 세미나 및 협업 커뮤니티 (Bay Area K-Group 직속)" />
+  <meta property="og:url" content="https://softmatter-kyu.github.io/BAKG-BioAI/" />
+  <meta property="og:image" content="https://softmatter-kyu.github.io/BAKG-BioAI/assets/logos/BAKG_BioAI_logo_light.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts: Pretendard (Korean) + Newsreader (Bio Editorial Serif) + JetBrains Mono (AI Precision) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <link rel="icon" type="image/png" href="assets/logos/BAKG_BioAI_logo_light_trim.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       Top Affiliation & External Official Links Banner
+       ====================================================================== -->
+  <div class="top-banner">
+    <div class="container top-banner__inner top-banner__inner--end">
+      <div class="top-banner__links">
+        <a class="ext-link" href="https://bayareakgroup.org/" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="bannerKgroup">K-Group 공식 홈</span> <span class="ext-link__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="ext-link" href="https://maps.google.com/?q=1290+Reamwood+Ave+B+Sunnyvale+CA+94089" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="bannerVenue">Dream Center (후원 장소)</span> <span class="ext-link__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="ext-link" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="bannerLuma">Luma RSVP</span> <span class="ext-link__arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Header / GNB (8 Tabs + KO/EN Toggle + Theme Toggle)
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="Bay Area K-Group BIO-AI Home">
+        <img src="assets/logos/BAKG_BioAI_logo_light_trim.png" alt="Bay Area K-Group BIO-AI 공식 로고" class="brand__logo logo-light" />
+        <img src="assets/logos/BAKG_BioAI_logo_dark_trim.png" alt="Bay Area K-Group BIO-AI 공식 로고" class="brand__logo logo-dark" />
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Main Navigation">
+        <a class="nav__link is-active" href="#home" data-i18n="navHome">홈</a>
+        <a class="nav__link" href="#newsletter" data-i18n="navNewsletter">리서치 소식</a>
+        <a class="nav__link" href="#seminars" data-i18n="navSeminars">세미나</a>
+        <a class="nav__link" href="#collaborations" data-i18n="navCollaborations">협업</a>
+        <a class="nav__link" href="#board" data-i18n="navBoard">운영진</a>
+        <a class="nav__link" href="#contact" data-i18n="navContact">참여·문의</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="한글/영어 전환 (Switch Korean / English)" title="KO / EN">
+          <span class="lang-toggle__opt is-current" data-lang-opt="ko">KO</span>
+          <span aria-hidden="true">/</span>
+          <span class="lang-toggle__opt" data-lang-opt="en">EN</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="라이트/다크 모드 전환" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         1. 홈 / Home
+         ==================================================================== -->
+    <section id="home" class="hero" data-tab-panel="home">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow__badge">Bay Area K-Group</span>
+              <span data-i18n="heroEyebrowSub">Direct Subgroup · Silicon Valley</span>
+            </div>
+
+            <h1 class="hero__title">
+              <span class="word-bio">Bio</span><span class="word-x">×</span><span class="word-ai">AI</span><br />
+              <span data-i18n="heroTitleSub">실리콘밸리 연구·협업 허브</span>
+            </h1>
+
+            <p class="hero__lead" data-i18n="heroLead">
+              생명과학의 깊이와 인공지능의 정밀함이 만나는 베이 에어리어 한인 연구자·엔지니어·업계 전문가 커뮤니티입니다.
+            </p>
+
+            <div class="hero__keywords">
+              <span class="tag tag--bio">Drug Discovery</span>
+              <span class="tag tag--bio">Virtual Cell · RNA</span>
+              <span class="tag tag--ai">Interpretable AI</span>
+              <span class="tag tag--ai">Foundation Models</span>
+              <span class="tag tag--bridge" data-i18n="heroTagMonthly">매월 토요일 정기 세미나</span>
+            </div>
+
+            <div class="hero__cta">
+              <a class="btn btn--accent" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer" data-i18n="heroCtaLuma">
+                Luma로 세미나 RSVP ↗
+              </a>
+              <a class="btn btn--outline" href="#collab-open" data-i18n="heroCtaCollab">
+                협업 프로젝트 보기
+              </a>
+            </div>
+          </div>
+
+          <aside class="spotlight-card" aria-label="Next Seminar">
+            <div class="spotlight-card__top">
+              <span class="spotlight-card__label" data-i18n="spotlightLabel">Next Monthly Seminar</span>
+              <span class="tag tag--bakg tag--mono">RSVP via Luma</span>
+            </div>
+            <h2 class="spotlight-card__title" data-i18n="spotlightTitle">2027년 1분기 BioAI 정기 세미나</h2>
+            <div class="spotlight-card__meta">
+              <div class="spotlight-card__meta-row">
+                <span class="tag tag--mono" data-i18n="spotlightDateKey">일정</span>
+                <span data-i18n="spotlightDateVal">매월 1회 토요일 · 12:30 – 3:30 PM</span>
+              </div>
+              <div class="spotlight-card__meta-row">
+                <span class="tag tag--mono" data-i18n="spotlightVenueKey">장소</span>
+                <span data-i18n="spotlightVenueVal">Dream Center (Sunnyvale, CA)</span>
+              </div>
+              <div class="spotlight-card__meta-row">
+                <span class="tag tag--mono" data-i18n="spotlightLangKey">언어</span>
+                <span data-i18n="spotlightLangVal">한국어 진행 · 음료 및 스낵 제공 (최대 50명)</span>
+              </div>
+            </div>
+            <div class="spotlight-card__footer">
+              <div>
+                <a class="btn btn--primary btn--sm" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer">
+                  luma.com/zzhpkr8t ↗
+                </a>
+                <div style="font-size:12px; color:var(--ink-faint); margin-top:6px;" data-i18n="spotlightQrHint">
+                  QR 클릭 시 크게 보기
+                </div>
+              </div>
+              <button type="button" class="qr-thumb" data-zoom-src="assets/qr/luma_qr_zzhpkr8t.png" data-zoom-caption="Luma RSVP (https://luma.com/zzhpkr8t)" aria-label="Enlarge Luma QR code">
+                <img src="assets/qr/luma_qr_zzhpkr8t.png" alt="Luma RSVP QR Code" />
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <div class="bridge-strip" aria-label="Bio and AI Domains">
+          <div class="bridge-side bridge-side--bio">
+            <span class="bridge-side__label">BIO</span>
+            <span class="tag tag--bio">Genomics</span>
+            <span class="tag tag--bio">Structural RNA/Protein</span>
+            <span class="tag tag--bio">Neuroscience</span>
+          </div>
+
+          <div class="bridge-center" aria-hidden="true">
+            <svg width="96" height="28" viewBox="0 0 96 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 14C16 4 28 24 40 14" stroke="var(--bio)" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="48" cy="14" r="4" fill="var(--bakg)"/>
+              <path d="M56 14H92" stroke="var(--ai)" stroke-width="1.6" stroke-dasharray="3 3"/>
+              <rect x="64" y="9" width="10" height="10" rx="2" stroke="var(--ai)" stroke-width="1.5"/>
+              <circle cx="86" cy="14" r="3" fill="var(--ai)"/>
+            </svg>
+          </div>
+
+          <div class="bridge-side bridge-side--ai">
+            <span class="tag tag--ai">Interpretable ML</span>
+            <span class="tag tag--ai">Generative Models</span>
+            <span class="tag tag--ai">Bio-Imaging</span>
+            <span class="bridge-side__label">AI</span>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top: 24px;">
+          <div class="card">
+            <div class="roadmap-card__head">
+              <strong data-i18n="roadmap2026Title">2026년 주요 활동</strong>
+              <span class="roadmap-card__year tag--bio">RECAP</span>
+            </div>
+            <ul class="roadmap-list" id="roadmap-2026"></ul>
+          </div>
+          <div class="card">
+            <div class="roadmap-card__head">
+              <strong data-i18n="roadmap2027Title">2027년 활동 계획</strong>
+              <span class="roadmap-card__year tag--ai">ROADMAP</span>
+            </div>
+            <ul class="roadmap-list" id="roadmap-2027"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. 뉴스레터 / Newsletter
+         ==================================================================== -->
+    <section id="newsletter" class="section section--subtle" data-tab-panel="newsletter">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__kicker">Newsletter &amp; Digest</span>
+            <h2 class="section__title" data-i18n="nlTitle">뉴스레터</h2>
+            <p class="section__desc" data-i18n="nlDesc">정기 세미나 일정, Luma RSVP 링크, 카카오톡 단체방 핵심 논문·공지 요약을 받아보세요.</p>
+          </div>
+        </div>
+
+        <div class="subscribe-box">
+          <div class="card">
+            <form id="newsletter-form">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="sub-email" data-i18n="nlEmailLabel">이메일 *</label>
+                  <input id="sub-email" name="email" type="email" required data-i18n-placeholder="nlEmailPh" placeholder="name@example.com" />
+                </div>
+                <div class="field">
+                  <label for="sub-affil" data-i18n="nlAffilLabel">소속 (학교·기업·스타트업) *</label>
+                  <input id="sub-affil" name="affiliation" type="text" required data-i18n-placeholder="nlAffilPh" placeholder="예: Stanford / NVIDIA" />
+                </div>
+                <div class="field field--full">
+                  <label data-i18n="nlInterestLabel">관심 분야 키워드</label>
+                  <div class="chip-checks">
+                    <label class="chip-check"><input type="checkbox" name="interest" value="Drug Discovery" /> Drug Discovery</label>
+                    <label class="chip-check"><input type="checkbox" name="interest" value="Virtual Cell" /> Virtual Cell</label>
+                    <label class="chip-check"><input type="checkbox" name="interest" value="RNA/Protein" /> RNA / Protein</label>
+                    <label class="chip-check"><input type="checkbox" name="interest" value="Imaging" /> Bio-Imaging</label>
+                    <label class="chip-check"><input type="checkbox" name="interest" value="Clinical AI" /> Clinical AI</label>
+                  </div>
+                </div>
+                <div class="field field--full">
+                  <div class="chip-checks">
+                    <label class="chip-check"><input type="checkbox" name="kakao" /> <span data-i18n="nlKakaoOpt">카카오톡 오픈채팅 참여 희망</span></label>
+                    <label class="chip-check"><input type="checkbox" name="speaker" /> <span data-i18n="nlSpeakerOpt">연사 추천 · 발표 의향 있음</span></label>
+                  </div>
+                </div>
+                <div class="field field--full">
+                  <button type="submit" class="btn btn--primary" style="width:100%;" data-i18n="nlSubmit">월간 세미나 소식 받기</button>
+                </div>
+              </div>
+              <div id="newsletter-result" class="form-result" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="card kakao-card">
+            <div>
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px;">
+                <strong data-i18n="kakaoTitle">카카오톡 단체방 핵심 요약</strong>
+                <span class="tag tag--mono">Weekly Digest</span>
+              </div>
+              <ul class="digest-list" id="kakao-digest-list"></ul>
+            </div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:12px; border-top:1px solid var(--border); flex-wrap:wrap;">
+              <span style="font-size:13px; color:var(--ink-muted);" data-i18n="kakaoJoinLabel">단체방 참여 문의</span>
+              <a class="btn btn--outline btn--sm" href="#contact" data-i18n="kakaoJoinBtn">가입 문의하기 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. 세미나 / Seminars (Sub-tabs: 예정 세미나 / 지난 세미나)
+         ==================================================================== -->
+    <section id="seminars" class="section" data-tab-panel="seminars">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__kicker">Monthly Seminars</span>
+            <h2 class="section__title" data-i18n="seminarsTitle">세미나</h2>
+            <p class="section__desc" data-i18n="seminarsDesc">매월 토요일 Dream Center에서 학계·산업계 Bio × AI 연구자를 초청해 세미나를 진행합니다.</p>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <div class="subtab-bar" role="tablist" aria-label="Seminar Sub-tabs">
+              <button type="button" class="subtab-btn is-active" data-subtab-group="seminars" data-subtab="upcoming" data-i18n="subUpcoming">예정 세미나</button>
+              <button type="button" class="subtab-btn" data-subtab-group="seminars" data-subtab="past" data-i18n="subPast">지난 세미나 (2026)</button>
+            </div>
+            <a class="btn btn--accent btn--sm" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer" data-i18n="upcomingAllBtn">
+              Luma RSVP ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Sub-panel: Upcoming -->
+        <div class="is-active-subpanel" data-subpanel-group="seminars" data-subpanel="upcoming">
+          <div class="grid-2">
+            <article class="card">
+              <div class="seminar-card__date" data-i18n="up1Date">2027-01 (예정) · 토요일 12:30 – 3:30 PM</div>
+              <h3 class="seminar-card__title" style="margin-bottom:8px;" data-i18n="up1Title">2027년 1월 정기 BioAI 세미나 — RNA Structure Prediction (이유한 박사 · NVIDIA)</h3>
+              <p style="margin:0 0 14px; font-size:14px; color:var(--ink-muted);" data-i18n="up1Venue">
+                Dream Center (1290 Reamwood Ave #B, Sunnyvale, CA) · 한국어 진행
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:18px;">
+                <span class="tag tag--bio">RNA Structure · Nucleo</span>
+                <span class="tag tag--ai">Bio Foundation Models</span>
+                <span class="tag tag--bakg" data-i18n="up1Status">Luma RSVP 오픈</span>
+              </div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <a class="btn btn--primary btn--sm" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer">Luma RSVP ↗</a>
+                <a class="btn btn--outline btn--sm" href="mailto:bio_ai@bayareakgroup.org?subject=[BAKG%20BioAI]%20Speaker%20Inquiry" data-i18n="up1SpeakBtn">연사 추천·발표 지원</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="seminar-card__date" data-i18n="up2Date">2027-02 (예정) · 토요일 12:30 – 3:30 PM</div>
+              <h3 class="seminar-card__title" style="margin-bottom:8px;" data-i18n="up2Title">ReAgent 해커톤 → NeurIPS 채택 연구 발표 &amp; Bio × AI 협업 세션</h3>
+              <p style="margin:0 0 14px; font-size:14px; color:var(--ink-muted);" data-i18n="up2Venue">
+                Dream Center (Sunnyvale) · 성종민·진현용·조예린·이유한·황민하 팀
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:18px;">
+                <span class="tag tag--bio">NeurIPS 2026</span>
+                <span class="tag tag--ai">AI Agents × Bio</span>
+                <span class="tag tag--bridge">Collaboration</span>
+              </div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <a class="btn btn--outline btn--sm" href="#collab-open" data-i18n="up2ProposeBtn">협업 주제 제안하기</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Sub-panel: Past Seminars Archive -->
+        <div data-subpanel-group="seminars" data-subpanel="past">
+          <div id="past-seminars-list" style="display:flex; flex-direction:column; gap:20px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. 협업 / Collaborations (Sub-tabs: 공동 연구·성과 / 협업 제안·매칭)
+         ==================================================================== -->
+    <section id="collaborations" class="section section--subtle" data-tab-panel="collaborations">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__kicker">Research &amp; Collaboration</span>
+            <h2 class="section__title" data-i18n="collabsTitle">협업</h2>
+            <p class="section__desc" data-i18n="collabsDesc">Bio · AI 도메인 전문가 간 해커톤, 공동 연구, 오픈소스 프로젝트를 연결하고 기록합니다.</p>
+          </div>
+          <div class="subtab-bar" role="tablist" aria-label="Collaboration Sub-tabs">
+            <button type="button" class="subtab-btn is-active" data-subtab-group="collaborations" data-subtab="done" data-i18n="subCollabDone">연구·해커톤 성과</button>
+            <button type="button" class="subtab-btn" data-subtab-group="collaborations" data-subtab="ongoing" data-i18n="subCollabOngoing">진행 중 연구</button>
+            <button type="button" class="subtab-btn" data-subtab-group="collaborations" data-subtab="open" data-i18n="subCollabOpen">협업 제안</button>
+          </div>
+        </div>
+
+        <!-- Sub-panel: Completed Research & Hackathon Outcomes -->
+        <div class="is-active-subpanel" data-subpanel-group="collaborations" data-subpanel="done">
+          <div class="grid-2" id="collab-done-grid"></div>
+        </div>
+
+        <!-- Sub-panel: Ongoing Research -->
+        <div data-subpanel-group="collaborations" data-subpanel="ongoing">
+          <div class="grid-2" id="collab-ongoing-grid"></div>
+        </div>
+
+        <!-- Sub-panel: Open Collaborations -->
+        <div data-subpanel-group="collaborations" data-subpanel="open">
+          <div class="filter-bar" role="group" aria-label="Collaboration Domain Filter" style="margin-bottom:18px;">
+            <button type="button" class="filter-pill is-active" data-collab-filter="all" data-i18n="filterAll">전체</button>
+            <button type="button" class="filter-pill" data-collab-filter="bio" data-i18n="filterBio">Bio 중심</button>
+            <button type="button" class="filter-pill" data-collab-filter="ai" data-i18n="filterAi">AI 중심</button>
+            <button type="button" class="filter-pill" data-collab-filter="bridge" data-i18n="filterBridge">Bio × AI 융합</button>
+          </div>
+
+          <div class="grid-3" id="collab-open-grid"></div>
+
+          <div style="margin-top:20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;" class="card">
+            <div>
+              <strong data-i18n="collabCtaTitle">새로운 협업을 제안하고 싶으신가요?</strong>
+              <div style="font-size:13.5px; color:var(--ink-muted);" data-i18n="collabCtaDesc">주제 키워드와 원하는 협업 형태(Bio/AI 파트너)를 보내주시면 커뮤니티에 공유해 드립니다.</div>
+            </div>
+            <a class="btn btn--primary btn--sm" href="mailto:bio_ai@bayareakgroup.org?subject=[BAKG%20BioAI]%20Collaboration%20Proposal" data-i18n="collabCtaBtn">
+              협업 제안하기 ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. 보더멤버 / Board Members
+         ==================================================================== -->
+    <section id="board" class="section" data-tab-panel="board">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__kicker">Organizers &amp; Board</span>
+            <h2 class="section__title" data-i18n="boardTitle">보더멤버</h2>
+            <p class="section__desc" data-i18n="boardDesc">사진 · 이름 · 소속 · 연락처 · 핵심 전문 분야 키워드 위주로 간결하게 소개합니다.</p>
+          </div>
+          <span class="tag tag--bakg" data-i18n="boardBadge">Bay Area K-Group 직속 운영진</span>
+        </div>
+
+        <div class="grid-3" id="board-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. 컨택 및 가입문의 / Contact & Join
+         ==================================================================== -->
+    <section id="contact" class="section section--subtle" data-tab-panel="contact">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__kicker">Contact · Join · Partners · FAQ</span>
+            <h2 class="section__title" data-i18n="contactTitle">컨택 및 가입문의</h2>
+            <p class="section__desc" data-i18n="contactDesc">신규 가입, 세미나 발표, 후원·협업 및 운영진 합류 문의를 환영합니다.</p>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:24px;">
+          <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; gap:18px;">
+            <div>
+              <span class="tag tag--bakg tag--mono" style="margin-bottom:10px;">Official Channels</span>
+              <h3 style="margin:0 0 8px; font-size:18px;" data-i18n="contactCardTitle">BioAI 운영진에게 연락하기</h3>
+              <p style="margin:0; font-size:14px; color:var(--ink-muted);" data-i18n="contactCardDesc">
+                세미나 참가(Luma RSVP), 카카오톡 오픈채팅 참여, 연사 추천, 장소·다과 스폰서십 문의는 공식 이메일로 연락해 주세요.
+              </p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <a class="btn btn--primary btn--sm" href="mailto:bio_ai@bayareakgroup.org">bio_ai@bayareakgroup.org</a>
+              <a class="btn btn--accent btn--sm" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer">Luma RSVP ↗</a>
+              <a class="btn btn--outline btn--sm" href="https://bayareakgroup.org/" target="_blank" rel="noopener noreferrer" data-i18n="contactKgroupBtn">K-Group 공식 홈 ↗</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px;">
+              <strong data-i18n="forumTitle">커뮤니티 게시판 (의견 · 논문 · Q&amp;A)</strong>
+              <span class="tag tag--mono" data-i18n="forumBadge">GitHub Discussions 연동 예정</span>
+            </div>
+            <div class="tab-bar" role="tablist" aria-label="Forum Categories">
+              <button type="button" class="tab-btn is-active" data-forum-cat="all" data-i18n="forumAll">전체</button>
+              <button type="button" class="tab-btn" data-forum-cat="review" data-i18n="forumReview">세미나 후기</button>
+              <button type="button" class="tab-btn" data-forum-cat="paper" data-i18n="forumPaper">논문 공유</button>
+              <button type="button" class="tab-btn" data-forum-cat="collab" data-i18n="forumCollab">협업 제안</button>
+              <button type="button" class="tab-btn" data-forum-cat="qa" data-i18n="forumQa">Q&amp;A</button>
+            </div>
+            <div class="forum-list" id="forum-list"></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:24px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; flex-wrap:wrap;">
+            <div>
+              <strong data-i18n="partnersTitle">장소 후원 및 연구·산업 네트워크</strong>
+              <div style="font-size:13px; color:var(--ink-muted);" data-i18n="partnersDesc">정기 세미나 공간 제공 및 연사·커뮤니티 교류 기관</div>
+            </div>
+            <a class="btn btn--outline btn--sm" href="mailto:bio_ai@bayareakgroup.org?subject=[BAKG%20BioAI]%20Sponsorship%20Inquiry" data-i18n="partnersBtn">후원·협업 문의하기</a>
+          </div>
+          <div class="partner-grid" id="partners-grid"></div>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logos/BAKG_BioAI_logo_light_trim.png" alt="Bay Area K-Group BIO-AI" class="footer__logo logo-light" />
+        <img src="assets/logos/BAKG_BioAI_logo_dark_trim.png" alt="Bay Area K-Group BIO-AI" class="footer__logo logo-dark" />
+        <div style="font-size:12.5px;">Dream Center · 1290 Reamwood Ave #B, Sunnyvale, CA 94089</div>
+      </div>
+
+      <div class="footer__links">
+        <a class="ext-link" href="https://bayareakgroup.org/" target="_blank" rel="noopener noreferrer">Bay Area K-Group ↗</a>
+        <a class="ext-link" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer">Luma RSVP ↗</a>
+        <a class="ext-link" href="mailto:bio_ai@bayareakgroup.org">bio_ai@bayareakgroup.org</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for QR & Flyers -->
+  <div class="modal" id="zoom-modal" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="modal__box">
+      <img id="zoom-modal-img" src="" alt="" />
+      <div id="zoom-modal-caption" style="font-size:13.5px; color:var(--ink-muted); margin-bottom:12px;"></div>
+      <button type="button" class="btn btn--outline btn--sm" id="zoom-modal-close" data-i18n="modalClose">닫기</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
