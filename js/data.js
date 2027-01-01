@@ -62,8 +62,10 @@ window.BAKG_BIOAI_I18N = {
     nlKakaoOpt: "오프라인 세미나 참석 후 카톡 채널 초대 희망 (오프라인 참석자 한정)",
     nlSpeakerOpt: "연사 추천 · 발표 의향 있음",
     nlSubmit: "월간 세미나 소식 받기",
+    nlSending: "전송 중...",
     nlSuccessTitle: "구독 신청이 접수되었습니다",
-    nlSuccessBody: "다음 정기 세미나 사전 등록은 Luma에서 바로 진행하실 수 있습니다:",
+    nlSuccessBody: "운영진 이메일로 전달되었습니다. 다음 정기 세미나 사전 등록은 Luma에서 바로 진행하실 수 있습니다:",
+    nlErrorFallback: "일시적인 네트워크 오류가 발생했습니다. 아래 링크로 바로 이메일을 보내주세요:",
 
     kakaoTitle: "오프라인 참여자용 카톡 채널 요약",
     kakaoJoinLabel: "카카오톡 채널은 오프라인 세미나 참석자에 한해 초대해 드립니다.",
@@ -183,8 +185,10 @@ window.BAKG_BIOAI_I18N = {
     nlKakaoOpt: "Request KakaoTalk invite after attending in person (offline attendees only)",
     nlSpeakerOpt: "Interested in speaking or nominating a speaker",
     nlSubmit: "Subscribe to Monthly Updates",
+    nlSending: "Sending...",
     nlSuccessTitle: "You're subscribed",
-    nlSuccessBody: "You can RSVP for our next seminar directly on Luma:",
+    nlSuccessBody: "Your subscription has been sent to our organizers. You can RSVP for our next seminar directly on Luma:",
+    nlErrorFallback: "A temporary network error occurred. Please send your subscription directly via email:",
 
     kakaoTitle: "KakaoTalk Digest (Offline Attendees)",
     kakaoJoinLabel: "KakaoTalk invitations are limited to offline seminar attendees only.",

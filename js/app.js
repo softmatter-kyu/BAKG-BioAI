@@ -480,20 +480,73 @@
   const nlForm = document.getElementById("newsletter-form");
   const nlResult = document.getElementById("newsletter-result");
 
-  nlForm?.addEventListener("submit", (e) => {
+  nlForm?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const email = nlForm.email.value.trim();
-    if (!email) return;
+    const affiliation = nlForm.affiliation.value.trim();
+    if (!email || !affiliation) return;
 
-    nlResult.innerHTML = `
-      <strong>${t("nlSuccessTitle")} (${email}).</strong><br/>
-      ${t("nlSuccessBody")}
-      <a href="${data.links.luma}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; font-weight:600;">
-        ${data.links.luma} ↗
-      </a>
-    `;
-    nlResult.classList.add("is-visible");
-    nlForm.reset();
+    const interests = Array.from(nlForm.querySelectorAll('input[name="interest"]:checked'))
+      .map((el) => el.value)
+      .join(", ");
+    const kakao = nlForm.kakao?.checked ? "Yes (오프라인 참석 후 초대 희망)" : "No";
+    const speaker = nlForm.speaker?.checked ? "Yes (연사 추천/발표 의향)" : "No";
+
+    const submitBtn = nlForm.querySelector('button[type="submit"]');
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = t("nlSending");
+    }
+
+    try {
+      const res = await fetch("https://formsubmit.co/ajax/softmatter.kyu@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify({
+          _subject: `[BAKG BioAI] 월간 세미나 뉴스레터 구독 신청 (${email})`,
+          _template: "table",
+          _captcha: "false",
+          Email: email,
+          Affiliation: affiliation,
+          Interests: interests || "None selected",
+          KakaoTalk_Offline_Invite: kakao,
+          Speaker_Interest: speaker
+        })
+      });
+
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+      nlResult.innerHTML = `
+        <strong>${t("nlSuccessTitle")} (${email}).</strong><br/>
+        ${t("nlSuccessBody")}
+        <a href="${data.links.luma}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; font-weight:600;">
+          ${data.links.luma} ↗
+        </a>
+      `;
+      nlResult.classList.add("is-visible");
+      nlForm.reset();
+    } catch (_err) {
+      const mailBody = encodeURIComponent(
+        `Email: ${email}\nAffiliation: ${affiliation}\nInterests: ${interests || "-"}\nKakaoTalk (Offline): ${kakao}\nSpeaker Interest: ${speaker}`
+      );
+      const mailHref = `mailto:softmatter.kyu@gmail.com?subject=${encodeURIComponent(
+        `[BAKG BioAI] 월간 세미나 구독 신청 (${email})`
+      )}&body=${mailBody}`;
+
+      nlResult.innerHTML = `
+        ${t("nlErrorFallback")}<br/>
+        <a href="${mailHref}" style="text-decoration:underline; font-weight:600;">softmatter.kyu@gmail.com ↗</a>
+      `;
+      nlResult.classList.add("is-visible");
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = t("nlSubmit");
+      }
+    }
   });
 
   const modal = document.getElementById("zoom-modal");
