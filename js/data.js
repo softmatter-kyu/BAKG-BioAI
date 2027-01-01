@@ -924,9 +924,14 @@ window.BAKG_BIOAI_DATA = {
     {
       name: { ko: "주샌프란시스코 총영사관", en: "Consulate General of the Republic of Korea in SF" },
       role: { ko: "세미나 식음료·행사 후원 (2026-10)", en: "Seminar & Lunch Sponsor (Oct 2026)" },
-      monogram: "ROK CONSULATE SF",
-      logo: "",
+      logo: "assets/sponsors/sf_consulate_logo.png",
       url: "https://overseas.mofa.go.kr/us-sanfrancisco-ko/index.do"
+    },
+    {
+      name: { ko: "Bay Area K-Group", en: "Bay Area K-Group" },
+      role: { ko: "공식 모체 · 커뮤니티 운영 지원", en: "Parent Organization & Operations" },
+      logo: "assets/sponsors/bakg_logo.png",
+      url: "https://bayareakgroup.org/"
     },
     {
       name: { ko: "Dream Center (Sunnyvale)", en: "Dream Center (Sunnyvale)" },
@@ -934,12 +939,6 @@ window.BAKG_BIOAI_DATA = {
       monogram: "DREAM CENTER",
       logo: "",
       url: "https://maps.app.goo.gl/pBVF3iqAdHNhxSmb8"
-    },
-    {
-      name: { ko: "Bay Area K-Group", en: "Bay Area K-Group" },
-      role: { ko: "공식 모체 · 커뮤니티 운영 지원", en: "Parent Organization & Operations" },
-      logo: "assets/logos/BAKG_K_mark.png",
-      url: "https://bayareakgroup.org/"
     }
   ],
 
