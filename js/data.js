@@ -304,8 +304,8 @@ window.BAKG_BIOAI_DATA = {
       {
         key: { ko: "커뮤니티", en: "Community" },
         text: {
-          ko: "오프라인 참여자용 카톡 채널 핵심 논문·도구 다이제스트 및 게시판 운영",
-          en: "Curated paper/tool digests from the offline attendee channel & community board"
+          ko: "오프라인 참여자용 카톡 채널 핵심 논문·도구 다이제스트 큐레이션 운영",
+          en: "Curated weekly paper & tool digests from our offline attendee channel"
         }
       },
       {
