@@ -116,9 +116,9 @@ window.BAKG_BIOAI_I18N = {
     forumCollab: "협업 제안",
     forumQa: "Q&A",
 
-    partnersTitle: "장소 후원 및 연구·산업 네트워크",
-    partnersDesc: "정기 세미나 공간 제공 및 연사·커뮤니티 교류 기관",
-    partnersBtn: "후원·협업 문의하기",
+    partnersTitle: "후원 기관 (Sponsors)",
+    partnersDesc: "정기 세미나 운영·식음료·공간을 직접 후원해 주신 기관입니다.",
+    partnersBtn: "후원 문의하기",
     venueSponsorPrefix: "장소 후원 · ",
 
     footerTitle: "Bay Area K-Group BIO-AI 소모임",
@@ -237,9 +237,9 @@ window.BAKG_BIOAI_I18N = {
     forumCollab: "Collabs",
     forumQa: "Q&A",
 
-    partnersTitle: "Venue Sponsor & Research/Industry Network",
-    partnersDesc: "Organizations supporting our venue, speakers, and community exchanges.",
-    partnersBtn: "Sponsor / Partner Inquiry",
+    partnersTitle: "Sponsors",
+    partnersDesc: "Organizations directly supporting our seminars, refreshments, and venue.",
+    partnersBtn: "Sponsorship Inquiry",
     venueSponsorPrefix: "Venue · ",
 
     footerTitle: "Bay Area K-Group BIO-AI Community",
@@ -916,26 +916,32 @@ window.BAKG_BIOAI_DATA = {
     }
   ],
 
-  partners: {
-    venue: [
-      { name: "Dream Center (Sunnyvale)", url: "https://maps.app.goo.gl/pBVF3iqAdHNhxSmb8" },
-      { name: "주샌프란시스코 총영사관 (행사 후원)", url: "https://overseas.mofa.go.kr/us-sanfrancisco-ko/index.do" }
-    ],
-    network: [
-      { name: "Bay Area K-Group", url: "https://bayareakgroup.org/" },
-      { name: "Stanford University", url: "https://www.stanford.edu/" },
-      { name: "UCSF", url: "https://www.ucsf.edu/" },
-      { name: "UC Berkeley", url: "https://www.berkeley.edu/" },
-      { name: "NVIDIA", url: "https://www.nvidia.com/" },
-      { name: "Genentech", url: "https://www.gene.com/" },
-      { name: "Illumina", url: "https://www.illumina.com/" },
-      { name: "Tempus AI", url: "https://www.tempus.com/" },
-      { name: "Arc Institute", url: "https://arcinstitute.org/" },
-      { name: "Chan Zuckerberg Biohub", url: "https://www.czbiohub.org/" },
-      { name: "Xaira Therapeutics", url: "https://www.xaira.com/" },
-      { name: "Genesis Molecular AI", url: "https://www.genesis.ml/" }
-    ]
-  },
+  /**
+   * 직접 후원 기관 (Sponsors) — 실제 금전·식음료·장소 후원을 제공한 기관만 로고 카드로 표시
+   * ※ 공식 로고 파일(assets/sponsors/*.png)을 추가하고 logo 경로를 입력하면 즉시 로고로 표시됩니다.
+   */
+  sponsors: [
+    {
+      name: { ko: "주샌프란시스코 총영사관", en: "Consulate General of the Republic of Korea in SF" },
+      role: { ko: "세미나 식음료·행사 후원 (2026-10)", en: "Seminar & Lunch Sponsor (Oct 2026)" },
+      monogram: "ROK CONSULATE SF",
+      logo: "",
+      url: "https://overseas.mofa.go.kr/us-sanfrancisco-ko/index.do"
+    },
+    {
+      name: { ko: "Dream Center (Sunnyvale)", en: "Dream Center (Sunnyvale)" },
+      role: { ko: "정기 세미나 장소 후원", en: "Monthly Seminar Venue Sponsor" },
+      monogram: "DREAM CENTER",
+      logo: "",
+      url: "https://maps.app.goo.gl/pBVF3iqAdHNhxSmb8"
+    },
+    {
+      name: { ko: "Bay Area K-Group", en: "Bay Area K-Group" },
+      role: { ko: "공식 모체 · 커뮤니티 운영 지원", en: "Parent Organization & Operations" },
+      logo: "assets/logos/BAKG_K_mark.png",
+      url: "https://bayareakgroup.org/"
+    }
+  ],
 
   faqs: [
     {

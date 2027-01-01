@@ -1450,6 +1450,65 @@ a.author-chip:hover {
   color: var(--bio);
 }
 
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.sponsor-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 20px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.sponsor-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.sponsor-card__logo {
+  height: 44px;
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
+}
+
+.sponsor-card__monogram {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.03em;
+}
+
+.sponsor-card__name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.sponsor-card__role {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
 /* ==========================================================================
    FAQ Accordion
    ========================================================================== */

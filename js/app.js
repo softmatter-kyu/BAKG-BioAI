@@ -385,20 +385,23 @@
 
   function renderPartnersAndFaq() {
     const partnersEl = document.getElementById("partners-grid");
-    if (partnersEl) {
-      const venueBadges = data.partners.venue
-        .map(
-          (p) =>
-            `<a class="partner-badge partner-badge--venue" href="${p.url}" target="_blank" rel="noopener noreferrer">${t("venueSponsorPrefix")}${p.name} ↗</a>`
-        )
+    if (partnersEl && data.sponsors) {
+      partnersEl.innerHTML = data.sponsors
+        .map((s) => {
+          const sName = pick(s.name);
+          const sRole = pick(s.role);
+          const visual = s.logo
+            ? `<img class="sponsor-card__logo" src="${s.logo}" alt="${sName}" loading="lazy" />`
+            : `<div class="sponsor-card__monogram">${s.monogram || sName}</div>`;
+          return `
+            <a class="sponsor-card" href="${s.url}" target="_blank" rel="noopener noreferrer">
+              ${visual}
+              <div class="sponsor-card__name">${sName} ↗</div>
+              <div class="sponsor-card__role">${sRole}</div>
+            </a>
+          `;
+        })
         .join("");
-      const networkBadges = data.partners.network
-        .map(
-          (p) =>
-            `<a class="partner-badge" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name} ↗</a>`
-        )
-        .join("");
-      partnersEl.innerHTML = venueBadges + networkBadges;
     }
 
     const faqEl = document.getElementById("faq-list");
