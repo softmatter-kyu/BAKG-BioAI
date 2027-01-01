@@ -233,9 +233,31 @@ button {
 }
 
 .brand__logo {
-  height: 48px;
+  height: 46px;
   width: auto;
   object-fit: contain;
+}
+
+.brand__divider {
+  width: 1px;
+  height: 24px;
+  background: var(--border-strong);
+  flex-shrink: 0;
+}
+
+.brand__tagline {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+@media (max-width: 1120px) {
+  .brand__divider,
+  .brand__tagline {
+    display: none;
+  }
 }
 
 .logo-dark { display: none; }

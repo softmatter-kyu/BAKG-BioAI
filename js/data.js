@@ -6,7 +6,7 @@
 window.BAKG_BIOAI_I18N = {
   ko: {
     pageTitle: "Bay Area K-Group BIO-AI 소모임",
-    brandFull: "Bay Area K-Group BIO-AI 소모임",
+    brandTagline: "실리콘밸리 바이오·AI 커뮤니티",
     bannerKgroup: "K-Group 공식 홈",
     bannerVenue: "Dream Center (후원 장소)",
     bannerLuma: "Luma RSVP",
@@ -127,7 +127,7 @@ window.BAKG_BIOAI_I18N = {
 
   en: {
     pageTitle: "Bay Area K-Group BIO-AI Community",
-    brandFull: "Bay Area K-Group BIO-AI Community",
+    brandTagline: "Silicon Valley Bio × AI Community",
     bannerKgroup: "K-Group Official",
     bannerVenue: "Dream Center (Venue)",
     bannerLuma: "Luma RSVP",
