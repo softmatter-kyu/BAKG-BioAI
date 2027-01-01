@@ -524,7 +524,7 @@ window.BAKG_BIOAI_DATA = {
         en: "ReAgent Hackathon Joint Research — Agentic Bio-AI Workflow"
       },
       participants: [
-        { name: { ko: "진현용", en: "Hyun Yong Jin" }, linkedin: "" },
+        { name: { ko: "진현용", en: "Hyun Yong Jin" }, linkedin: "https://www.linkedin.com/in/hjin/" },
         { name: { ko: "성종민", en: "Jongmin Sung" }, linkedin: "https://www.linkedin.com/in/jongmin-sung/" },
         { name: { ko: "조예린", en: "Yehlin Cho" }, linkedin: "https://www.linkedin.com/in/yehlin-cho-122a1b1b4/" },
         { name: { ko: "이유한", en: "Youhan Lee" }, linkedin: "https://www.linkedin.com/in/youhanlee/" },
@@ -708,7 +708,8 @@ window.BAKG_BIOAI_DATA = {
       affiliation: "Genentech · BioAI Board",
       initials: "진",
       contacts: [
-        { label: "jinhyunyong@gmail.com", href: "mailto:jinhyunyong@gmail.com" }
+        { label: "jinhyunyong@gmail.com", href: "mailto:jinhyunyong@gmail.com" },
+        { label: "LinkedIn", href: "https://www.linkedin.com/in/hjin/" }
       ],
       keywords: [
         { label: "Immunology", type: "bio" },
