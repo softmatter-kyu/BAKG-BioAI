@@ -252,7 +252,7 @@ window.BAKG_BIOAI_DATA = {
     kgroup: "https://bayareakgroup.org/",
     luma: "https://luma.com/zzhpkr8t",
     email: "bio_ai@bayareakgroup.org",
-    venueMap: "https://maps.google.com/?q=1290+Reamwood+Ave+B+Sunnyvale+CA+94089"
+    venueMap: "https://maps.app.goo.gl/pBVF3iqAdHNhxSmb8"
   },
 
   roadmap: {
@@ -850,7 +850,7 @@ window.BAKG_BIOAI_DATA = {
 
   partners: {
     venue: [
-      { name: "Dream Center (Sunnyvale)", url: "https://maps.google.com/?q=1290+Reamwood+Ave+B+Sunnyvale+CA+94089" },
+      { name: "Dream Center (Sunnyvale)", url: "https://maps.app.goo.gl/pBVF3iqAdHNhxSmb8" },
       { name: "주샌프란시스코 총영사관 (행사 후원)", url: "https://overseas.mofa.go.kr/us-sanfrancisco-ko/index.do" }
     ],
     network: [
