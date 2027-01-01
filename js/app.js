@@ -135,10 +135,10 @@
       .join("");
   }
 
-  function renderSeminars() {
-    const seminarsEl = document.getElementById("past-seminars-list");
-    if (!seminarsEl) return;
-    seminarsEl.innerHTML = data.seminars
+  function renderSeminarList(elId, list) {
+    const el = document.getElementById(elId);
+    if (!el || !list) return;
+    el.innerHTML = list
       .map((sem) => {
         const tagsHtml = sem.tags
           .map((tg) => `<span class="tag tag--${tg.type}">${pick(tg.label)}</span>`)
@@ -158,7 +158,7 @@
               ? `<a class="social-pill social-pill--linkedin" href="${sp.linkedin}" target="_blank" rel="noopener noreferrer" aria-label="${spName} LinkedIn"><span class="social-pill__icon" aria-hidden="true">in</span>LinkedIn ↗</a>`
               : "";
             const websiteBadge = sp.website
-              ? `<a class="social-pill" href="${sp.website}" target="_blank" rel="noopener noreferrer" aria-label="${spName} Website">Website ↗</a>`
+              ? `<a class="social-pill" href="${sp.website}" target="_blank" rel="noopener noreferrer" aria-label="${spName} Website">Link ↗</a>`
               : "";
             return `
               <div class="speaker-item">
@@ -185,6 +185,12 @@
               </div>`
             : "";
 
+        const actionHtml = sem.rsvpUrl
+          ? `<div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a class="btn btn--primary btn--sm" href="${sem.rsvpUrl}" target="_blank" rel="noopener noreferrer">${pick(sem.rsvpLabel) || "Luma RSVP ↗"}</a>
+            </div>`
+          : "";
+
         return `
           <article class="card seminar-card">
             <div class="seminar-card__header">
@@ -197,10 +203,16 @@
             </div>
             <div class="speakers-grid">${speakersHtml}</div>
             ${mediaHtml}
+            ${actionHtml}
           </article>
         `;
       })
       .join("");
+  }
+
+  function renderSeminars() {
+    renderSeminarList("upcoming-seminars-list", data.upcomingSeminars);
+    renderSeminarList("past-seminars-list", data.seminars);
   }
 
   function collabCardHtml(c) {

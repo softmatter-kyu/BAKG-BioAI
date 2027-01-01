@@ -286,41 +286,9 @@
           </div>
         </div>
 
-        <!-- Sub-panel: Upcoming -->
+        <!-- Sub-panel: Upcoming (Same Card Format as Past Seminars) -->
         <div class="is-active-subpanel" data-subpanel-group="seminars" data-subpanel="upcoming">
-          <div class="grid-2">
-            <article class="card">
-              <div class="seminar-card__date" data-i18n="up1Date">2027-01 (예정) · 토요일 12:30 – 3:30 PM</div>
-              <h3 class="seminar-card__title" style="margin-bottom:8px;" data-i18n="up1Title">2027년 1월 정기 BioAI 세미나 — RNA Structure Prediction (이유한 박사 · NVIDIA)</h3>
-              <p style="margin:0 0 14px; font-size:14px; color:var(--ink-muted);" data-i18n="up1Venue">
-                Dream Center (1290 Reamwood Ave #B, Sunnyvale, CA) · 한국어 진행
-              </p>
-              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:18px;">
-                <span class="tag tag--bio">RNA Structure · Nucleo</span>
-                <span class="tag tag--ai">Bio Foundation Models</span>
-                <span class="tag tag--bakg" data-i18n="up1Status">Luma RSVP 오픈</span>
-              </div>
-              <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                <a class="btn btn--primary btn--sm" href="https://luma.com/zzhpkr8t" target="_blank" rel="noopener noreferrer">Luma RSVP ↗</a>
-              </div>
-            </article>
-
-            <article class="card">
-              <div class="seminar-card__date" data-i18n="up2Date">2027-02 (예정) · 토요일 12:30 – 3:30 PM</div>
-              <h3 class="seminar-card__title" style="margin-bottom:8px;" data-i18n="up2Title">ReAgent 해커톤 → NeurIPS 채택 연구 발표 &amp; Bio × AI 협업 세션</h3>
-              <p style="margin:0 0 14px; font-size:14px; color:var(--ink-muted);" data-i18n="up2Venue">
-                Dream Center (Sunnyvale) · 성종민·진현용·조예린·이유한·황민하 팀
-              </p>
-              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:18px;">
-                <span class="tag tag--bio">NeurIPS 2026</span>
-                <span class="tag tag--ai">AI Agents × Bio</span>
-                <span class="tag tag--bridge">Collaboration</span>
-              </div>
-              <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                <a class="btn btn--outline btn--sm" href="#collab-open" data-i18n="up2ProposeBtn">협업 주제 제안하기</a>
-              </div>
-            </article>
-          </div>
+          <div id="upcoming-seminars-list" style="display:flex; flex-direction:column; gap:20px;"></div>
         </div>
 
         <!-- Sub-panel: Past Seminars Archive -->
@@ -489,7 +457,7 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261231c"></script>
-  <script src="js/app.js?v=20261231c"></script>
+  <script src="js/data.js?v=20261231d"></script>
+  <script src="js/app.js?v=20261231d"></script>
 </body>
 </html>

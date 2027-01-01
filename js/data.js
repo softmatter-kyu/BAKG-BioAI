@@ -318,6 +318,67 @@ window.BAKG_BIOAI_DATA = {
     ]
   },
 
+  upcomingSeminars: [
+    {
+      id: "2027-01-16",
+      date: {
+        ko: "2027-01-16 (토) · 12:30 – 3:30 PM",
+        en: "Jan 16, 2027 (Sat) · 12:30 – 3:30 PM"
+      },
+      title: "Single-Cell RNA-seq in Clinical Trials & Nucleo RNA Structure Prediction",
+      venue: "Dream Center (1290 Reamwood Ave #B, Sunnyvale, CA)",
+      rsvpUrl: "https://luma.com/zzhpkr8t",
+      rsvpLabel: { ko: "Luma RSVP ↗", en: "Luma RSVP ↗" },
+      tags: [
+        { label: { ko: "Bio · scRNA-seq & Clinical", en: "Bio · scRNA-seq & Clinical" }, type: "bio" },
+        { label: { ko: "Bio · RNA Structure", en: "Bio · RNA Structure" }, type: "bio" },
+        { label: { ko: "AI · Nucleo", en: "AI · Nucleo" }, type: "ai" },
+        { label: { ko: "RSVP 오픈", en: "RSVP Open" }, type: "bakg" }
+      ],
+      speakers: [
+        {
+          name: { ko: "정민우 CTO (Minwoo Jung)", en: "Minwoo Jung (CTO)" },
+          affiliation: "CTO · Single-Cell & Clinical AI",
+          initials: "MJ",
+          linkedin: "https://www.linkedin.com/in/minwoo-jung-330531228",
+          talk: "Cell-Augmented Patient Data for Stratification in Clinical Trials"
+        },
+        {
+          name: { ko: "이유한 박사 (Youhan Lee)", en: "Dr. Youhan Lee" },
+          affiliation: "NVIDIA",
+          photo: "seminars/2026/2026-12-05_Dec_Seminar/speakers/Youhan_Lee.jpeg",
+          linkedin: "https://www.linkedin.com/in/youhanlee/",
+          talk: "Nucleo, RNA structure prediction model"
+        }
+      ],
+      media: []
+    },
+    {
+      id: "2027-02",
+      date: {
+        ko: "2027-02 (예정) · 토요일 12:30 – 3:30 PM",
+        en: "Feb 2027 (TBD) · Saturday 12:30 – 3:30 PM"
+      },
+      title: "ReAgent Hackathon → NeurIPS Accepted Paper & Bio × AI Collaboration",
+      venue: "Dream Center (Sunnyvale, CA)",
+      tags: [
+        { label: { ko: "NeurIPS 2026", en: "NeurIPS 2026" }, type: "bakg" },
+        { label: { ko: "AI Agents × Bio", en: "AI Agents × Bio" }, type: "ai" },
+        { label: { ko: "Collaboration", en: "Collaboration" }, type: "bridge" }
+      ],
+      speakers: [
+        {
+          name: { ko: "BAKG BioAI 해커톤 공동 팀", en: "BAKG BioAI Hackathon Team" },
+          affiliation: "진현용 · 성종민 · 조예린 · 이유한 · 황민하",
+          initials: "AI",
+          website: "https://arxiv.org/pdf/2612.30658",
+          talk: "ReAgent Hackathon Joint Research (arXiv:2612.30658, NeurIPS 2026)"
+        }
+      ],
+      media: []
+    }
+  ],
+
   seminars: [
     {
       id: "2026-12-05",
