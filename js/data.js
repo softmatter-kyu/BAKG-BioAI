@@ -59,15 +59,15 @@ window.BAKG_BIOAI_I18N = {
     nlAffilLabel: "소속 (학교·기업·스타트업) *",
     nlAffilPh: "예: Stanford / NVIDIA",
     nlInterestLabel: "관심 분야 키워드",
-    nlKakaoOpt: "카카오톡 오픈채팅 참여 희망",
+    nlKakaoOpt: "오프라인 세미나 참석 후 카톡 채널 초대 희망 (오프라인 참석자 한정)",
     nlSpeakerOpt: "연사 추천 · 발표 의향 있음",
     nlSubmit: "월간 세미나 소식 받기",
     nlSuccessTitle: "구독 신청이 접수되었습니다",
     nlSuccessBody: "다음 정기 세미나 사전 등록은 Luma에서 바로 진행하실 수 있습니다:",
 
     kakaoTitle: "오프라인 참여자용 카톡 채널 요약",
-    kakaoJoinLabel: "오프라인 참여자용 카톡 채널 문의 (bio_ai@bayareakgroup.org)",
-    kakaoJoinBtn: "가입 문의하기 →",
+    kakaoJoinLabel: "카카오톡 채널은 오프라인 세미나 참석자에 한해 초대해 드립니다.",
+    kakaoJoinBtn: "세미나 일정 보기 →",
 
     upcomingTitle: "다가올 행사",
     upcomingDesc: "Luma RSVP를 통해 사전 신청을 받고 있으며, 정원(50명) 내 선착순으로 진행됩니다.",
@@ -105,7 +105,7 @@ window.BAKG_BIOAI_I18N = {
     contactTitle: "참여·문의",
     contactDesc: "신규 가입, 세미나 발표, 후원·협업 및 운영진 합류 문의를 환영합니다.",
     contactCardTitle: "BioAI 운영진에게 연락하기",
-    contactCardDesc: "세미나 참가(Luma RSVP), 카카오톡 오픈채팅 참여, 연사 추천, 장소·다과 스폰서십 문의는 공식 이메일로 연락해 주세요.",
+    contactCardDesc: "세미나 참가(Luma RSVP), 연사 추천, 장소·다과 스폰서십 및 협업 문의는 공식 이메일로 연락해 주세요. 카카오톡 채널은 오프라인 세미나 참석자에 한해 초대해 드립니다.",
     contactKgroupBtn: "K-Group 공식 홈 ↗",
 
     forumTitle: "커뮤니티 게시판 (의견 · 논문 · Q&A)",
@@ -180,15 +180,15 @@ window.BAKG_BIOAI_I18N = {
     nlAffilLabel: "Affiliation (School / Company / Startup) *",
     nlAffilPh: "e.g., Stanford / NVIDIA",
     nlInterestLabel: "Research & Topic Keywords",
-    nlKakaoOpt: "Interested in joining the KakaoTalk group",
+    nlKakaoOpt: "Request KakaoTalk invite after attending in person (offline attendees only)",
     nlSpeakerOpt: "Interested in speaking or nominating a speaker",
     nlSubmit: "Subscribe to Monthly Updates",
     nlSuccessTitle: "You're subscribed",
     nlSuccessBody: "You can RSVP for our next seminar directly on Luma:",
 
     kakaoTitle: "KakaoTalk Digest (Offline Attendees)",
-    kakaoJoinLabel: "Offline attendee channel inquiry (bio_ai@bayareakgroup.org)",
-    kakaoJoinBtn: "Contact to Join →",
+    kakaoJoinLabel: "KakaoTalk invitations are limited to offline seminar attendees only.",
+    kakaoJoinBtn: "View Seminars →",
 
     upcomingTitle: "Upcoming Events",
     upcomingDesc: "Registration is managed via Luma RSVP (up to 50 attendees, first-come first-served).",
@@ -226,7 +226,7 @@ window.BAKG_BIOAI_I18N = {
     contactTitle: "Contact & Join",
     contactDesc: "Reach out for membership, speaking, sponsorship, collaborations, or joining the organizing board.",
     contactCardTitle: "Get in Touch with BioAI Organizers",
-    contactCardDesc: "For seminar RSVP, KakaoTalk access, speaker nominations, or venue/refreshment sponsorship, email our team directly.",
+    contactCardDesc: "For seminar RSVP, speaker nominations, sponsorship, or collaborations, email our team directly. KakaoTalk channel invitations are limited to offline seminar attendees only.",
     contactKgroupBtn: "K-Group Official ↗",
 
     forumTitle: "Community Board (Notes · Papers · Q&A)",
@@ -885,10 +885,10 @@ window.BAKG_BIOAI_DATA = {
       }
     },
     {
-      q: { ko: "참가 신청 방법과 비용은 어떻게 되나요?", en: "How do I register, and is there a fee?" },
+      q: { ko: "참가 신청 방법과 카카오톡 채널 초대는 어떻게 되나요?", en: "How do I register and join the KakaoTalk channel?" },
       a: {
-        ko: "Luma RSVP (luma.com/zzhpkr8t)를 통해 사전 신청해 주세요. 다과·음료 준비를 위한 소정의 참가비 또는 후원으로 운영되며, 세미나는 한국어로 진행됩니다.",
-        en: "Please RSVP in advance via Luma (luma.com/zzhpkr8t). Refreshments are supported by sponsors or a small fee, and seminars are conducted in Korean."
+        ko: "Luma RSVP (luma.com/zzhpkr8t)를 통해 사전 신청해 주세요. 카카오톡 채널은 오프라인 세미나 참석자에 한해 현장에서 확인 후 초대해 드립니다.",
+        en: "Please RSVP in advance via Luma (luma.com/zzhpkr8t). KakaoTalk channel invitations are strictly limited to offline seminar attendees."
       }
     },
     {
