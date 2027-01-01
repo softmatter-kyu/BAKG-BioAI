@@ -95,7 +95,7 @@ window.BAKG_BIOAI_I18N = {
     filterAi: "AI 중심",
     filterBridge: "Bio × AI 융합",
     collabCtaTitle: "새로운 협업을 제안하고 싶으신가요?",
-    collabCtaDesc: "주제 키워드와 원하는 협업 형태(Bio/AI 파트너)를 보내주시면 커뮤니티에 공유해 드립니다.",
+    collabCtaDesc: "연구주제, 제안자, 모집 포지션, 모집기간을 보내주시면 운영진 검토 후 선별해 게시합니다.",
     collabCtaBtn: "협업 제안하기 ↗",
 
     boardTitle: "운영진",
@@ -216,7 +216,7 @@ window.BAKG_BIOAI_I18N = {
     filterAi: "AI-led",
     filterBridge: "Bio × AI",
     collabCtaTitle: "Have a collaboration idea to share?",
-    collabCtaDesc: "Send us your topic keywords and the Bio/AI partner profile you're looking for — we'll feature it to the community.",
+    collabCtaDesc: "Send your topic, proposer info, roles needed, and period — organizers review and curate proposals before posting.",
     collabCtaBtn: "Propose Collaboration ↗",
 
     boardTitle: "Board Members",
