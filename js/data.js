@@ -713,14 +713,14 @@ window.BAKG_BIOAI_DATA = {
     },
     {
       name: { ko: "최용빈 (Yongbin Choi)", en: "Yongbin Choi" },
-      affiliation: "BioAI Board",
+      affiliation: "Access Lead · BioAI Board",
       initials: "최",
       contacts: [
         { label: "yb9194@gmail.com", href: "mailto:yb9194@gmail.com" }
       ],
       keywords: [
-        { label: "US Pharma & Healthcare", type: "bio" },
-        { label: "Bio Strategy", type: "bridge" }
+        { label: "Market Access", type: "bio" },
+        { label: "US Pharma Commercialization", type: "bridge" }
       ]
     },
     {

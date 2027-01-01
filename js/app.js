@@ -311,10 +311,13 @@
           .map((k) => `<span class="tag tag--${k.type}">${pick(k.label)}</span>`)
           .join("");
         const contacts = m.contacts
-          .map(
-            (c) =>
-              `<a href="${c.href}" ${c.href.startsWith("http") ? 'target="_blank" rel="noopener noreferrer"' : ""}>${c.label} ↗</a>`
-          )
+          .map((c) => {
+            const isLinkedIn = c.label.toLowerCase() === "linkedin" || c.href.includes("linkedin.com");
+            if (isLinkedIn) {
+              return `<a class="social-pill social-pill--linkedin" href="${c.href}" target="_blank" rel="noopener noreferrer"><span class="social-pill__icon" aria-hidden="true">in</span>LinkedIn ↗</a>`;
+            }
+            return `<a href="${c.href}" ${c.href.startsWith("http") ? 'target="_blank" rel="noopener noreferrer"' : ""}>${c.label} ↗</a>`;
+          })
           .join("");
         return `
           <article class="card board-card">
