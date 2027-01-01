@@ -761,7 +761,7 @@ window.BAKG_BIOAI_DATA = {
   ],
 
   /**
-   * 보더 멤버 (6명 — 5가지 핵심 항목: 사진, 이름, 소속, 연락처, 핵심 전문성 키워드)
+   * 운영진 (6명 — 5가지 핵심 항목: 사진, 이름, 소속, 연락처, 핵심 전문성 키워드)
    */
   boardMembers: [
     {
@@ -966,7 +966,7 @@ window.BAKG_BIOAI_DATA = {
       }
     },
     {
-      q: { ko: "연사 추천, 발표 지원 또는 운영진(보더) 합류는 어떻게 문의하나요?", en: "How can I speak, nominate a speaker, or join the board?" },
+      q: { ko: "연사 추천, 발표 지원 또는 운영진 합류는 어떻게 문의하나요?", en: "How can I speak, nominate a speaker, or join the organizers?" },
       a: {
         ko: "연사 추천, 발표 지원, 협업 제안 및 운영진 합류 문의는 언제든 bio_ai@bayareakgroup.org로 연락해 주세요.",
         en: "Please email bio_ai@bayareakgroup.org anytime for speaker nominations, talks, collaborations, or board inquiries."
