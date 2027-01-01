@@ -342,8 +342,9 @@ window.BAKG_BIOAI_DATA = {
         },
         {
           name: { ko: "성종민 박사 (Jongmin Sung)", en: "Dr. Jongmin Sung" },
-          affiliation: "BAKG BioAI Organizer",
+          affiliation: "Stanford School of Medicine · BAKG BioAI",
           photo: "seminars/2026/2026-12-05_Dec_Seminar/speakers/Jongmin_Sung.jpeg",
+          linkedin: "https://www.linkedin.com/in/jongmin-sung/",
           talk: "Mechanistic Modeling, Synthetic Data & Bio-AI Perspectives (Special Talk)"
         }
       ],
@@ -403,9 +404,9 @@ window.BAKG_BIOAI_DATA = {
       ],
       speakers: [
         {
-          name: { ko: "선광규 박사 (Kwangkyu Sun)", en: "Dr. Kwangkyu Sun" },
+          name: { ko: "선광규 박사 (Gwanggyu Sun)", en: "Dr. Gwanggyu Sun" },
           affiliation: "Arc Institute",
-          initials: "KS",
+          initials: "GS",
           website: "https://www.biorxiv.org/content/10.64898/2026.10.21.760802v1",
           talk: "Genome Modeling & Noncoding Mining with Evo 2 (DNA Foundation Model)"
         },
@@ -463,14 +464,15 @@ window.BAKG_BIOAI_DATA = {
       speakers: [
         {
           name: { ko: "황민하 박사 (Minha Hwang)", en: "Dr. Minha Hwang" },
-          affiliation: "AI / Data Science",
+          affiliation: "Microsoft AI",
           initials: "MH",
+          linkedin: "https://www.linkedin.com/in/minha-hwang-7440771",
           website: "https://github.com/DrSquare/CausalInferenceToolkit",
           talk: "Causal Inference Toolkit (Double ML, Causal Forests, Synthetic Control)"
         },
         {
-          name: { ko: "최규환 박사 (Kyuhwan Choi)", en: "Dr. Kyuhwan Choi" },
-          affiliation: "BAKG BioAI Organizer",
+          name: { ko: "최규환 박사 (Kyu Hwan Choi)", en: "Dr. Kyu Hwan Choi" },
+          affiliation: "Stanford University · BAKG BioAI",
           initials: "KC",
           talk: "Mechanical Characterization of Biomaterials"
         }
@@ -518,11 +520,11 @@ window.BAKG_BIOAI_DATA = {
         en: "ReAgent Hackathon Joint Research — Agentic Bio-AI Workflow"
       },
       participants: [
-        { name: { ko: "진현용", en: "Hyunyong Jin" }, linkedin: "" },
-        { name: { ko: "성종민", en: "Jongmin Sung" }, linkedin: "" },
+        { name: { ko: "진현용", en: "Hyun Yong Jin" }, linkedin: "" },
+        { name: { ko: "성종민", en: "Jongmin Sung" }, linkedin: "https://www.linkedin.com/in/jongmin-sung/" },
         { name: { ko: "조예린", en: "Yehlin Cho" }, linkedin: "https://www.linkedin.com/in/yehlin-cho-122a1b1b4/" },
         { name: { ko: "이유한", en: "Youhan Lee" }, linkedin: "https://www.linkedin.com/in/youhanlee/" },
-        { name: { ko: "황민하", en: "Minha Hwang" }, linkedin: "" }
+        { name: { ko: "황민하", en: "Minha Hwang" }, linkedin: "https://www.linkedin.com/in/minha-hwang-7440771" }
       ],
       links: [
         { label: "arXiv:2612.30658 ↗", href: "https://arxiv.org/pdf/2612.30658" }
@@ -539,7 +541,7 @@ window.BAKG_BIOAI_DATA = {
       },
       participants: [
         { name: { ko: "유권태 (Illumina)", en: "Kwon Tae You (Illumina)" }, linkedin: "" },
-        { name: { ko: "송진엽 (Xaira)", en: "Jinyeop Song (Xaira)" }, linkedin: "" }
+        { name: { ko: "송진엽 (Xaira)", en: "Jinyeop Song (Xaira)" }, linkedin: "https://www.linkedin.com/in/jinyeopsong3110" }
       ],
       links: [
         { label: "CellularAI Article ↗", href: "https://www.illumina.com/science/genomics-research/articles/introducing-the-cellularai-algorithm--predicting-single-cell-res.html" },
@@ -556,7 +558,7 @@ window.BAKG_BIOAI_DATA = {
         en: "CausalInferenceToolkit — Runnable Causal ML Notebooks via Agentic Coding"
       },
       participants: [
-        { name: { ko: "황민하", en: "Minha Hwang" }, linkedin: "" }
+        { name: { ko: "황민하 (Microsoft AI)", en: "Minha Hwang (Microsoft AI)" }, linkedin: "https://www.linkedin.com/in/minha-hwang-7440771" }
       ],
       links: [
         { label: "GitHub Repository ↗", href: "https://github.com/DrSquare/CausalInferenceToolkit" }
@@ -572,7 +574,7 @@ window.BAKG_BIOAI_DATA = {
         en: "Noncoding Genome Mining with Evo Biological Language Models"
       },
       participants: [
-        { name: { ko: "선광규 (Arc Institute)", en: "Kwangkyu Sun (Arc Institute)" }, linkedin: "" }
+        { name: { ko: "선광규 (Arc Institute)", en: "Gwanggyu Sun (Arc Institute)" }, linkedin: "" }
       ],
       links: [
         { label: "bioRxiv Preprint ↗", href: "https://www.biorxiv.org/content/10.64898/2026.10.21.760802v1" }
@@ -606,7 +608,7 @@ window.BAKG_BIOAI_DATA = {
         en: "Agent-Assisted Bio-AI Book & Open Knowledge Resource"
       },
       participants: [
-        { name: { ko: "성종민", en: "Jongmin Sung" }, linkedin: "" }
+        { name: { ko: "성종민 (Stanford)", en: "Jongmin Sung (Stanford)" }, linkedin: "https://www.linkedin.com/in/jongmin-sung/" }
       ],
       links: [
         { label: "latentcell.ai ↗", href: "https://latentcell.ai/" }
@@ -622,7 +624,7 @@ window.BAKG_BIOAI_DATA = {
         en: "Bio Knowledge Graph (GraphRAG) with Compressed Embeddings"
       },
       participants: [
-        { name: { ko: "황민하", en: "Minha Hwang" }, linkedin: "" },
+        { name: { ko: "황민하 (Microsoft AI)", en: "Minha Hwang (Microsoft AI)" }, linkedin: "https://www.linkedin.com/in/minha-hwang-7440771" },
         { name: { ko: "류성옥", en: "Seongok Ryu" }, linkedin: "https://www.linkedin.com/in/seongok-ryu-502b91249" }
       ],
       links: [
@@ -698,15 +700,15 @@ window.BAKG_BIOAI_DATA = {
    */
   boardMembers: [
     {
-      name: { ko: "진현용 (Hyunyong Jin)", en: "Hyunyong Jin" },
-      affiliation: "BioAI Board",
+      name: { ko: "진현용 (Hyun Yong Jin)", en: "Hyun Yong Jin" },
+      affiliation: "Genentech · BioAI Board",
       initials: "진",
       contacts: [
         { label: "jinhyunyong@gmail.com", href: "mailto:jinhyunyong@gmail.com" }
       ],
       keywords: [
         { label: "Immunology", type: "bio" },
-        { label: "Drug Discovery", type: "bridge" }
+        { label: "Translational Medicine", type: "bridge" }
       ]
     },
     {
@@ -723,10 +725,11 @@ window.BAKG_BIOAI_DATA = {
     },
     {
       name: { ko: "성종민 (Jongmin Sung)", en: "Jongmin Sung" },
-      affiliation: "BioAI Board",
+      affiliation: "Stanford School of Medicine · BioAI Board",
       photo: "seminars/2026/2026-12-05_Dec_Seminar/speakers/Jongmin_Sung.jpeg",
       contacts: [
-        { label: "jongmin.sung@gmail.com", href: "mailto:jongmin.sung@gmail.com" }
+        { label: "jongmin.sung@gmail.com", href: "mailto:jongmin.sung@gmail.com" },
+        { label: "LinkedIn", href: "https://www.linkedin.com/in/jongmin-sung/" }
       ],
       keywords: [
         { label: "Biophysics · Protein Dynamics", type: "bio" },
@@ -758,8 +761,8 @@ window.BAKG_BIOAI_DATA = {
       ]
     },
     {
-      name: { ko: "최규환 (Kyuhwan Choi)", en: "Kyuhwan Choi" },
-      affiliation: "BioAI Board",
+      name: { ko: "최규환 (Kyu Hwan Choi)", en: "Kyu Hwan Choi" },
+      affiliation: "Stanford University · BioAI Board",
       initials: "최",
       contacts: [
         { label: "softmatter.kyu@gmail.com", href: "mailto:softmatter.kyu@gmail.com" }
